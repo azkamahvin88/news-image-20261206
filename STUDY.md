@@ -86,8 +86,10 @@ in the 3 Dec round — it is the exception, not the rule).
    OFFICIAL/CONFIRMED/REPORTED/CLAIM/TODAY badge. Heroes must be scenes
    a viewer recognises in one second; consensus top stories of the day,
    in the order the field agrees on.
-5. 15 pictured stories (3 rows of 5), small number chip top-right of
-   EVERY panel, body ≤88 chars so it fits two lines with no truncation.
+5. 12 pictured stories (2 rows of 6, v2.1 rework — v2's 15 pictured in
+   3 rows of 5 were too small to read at thumbnail size; the live top 3
+   all use 8–12 bigger pictured panels), small number chip top-right of
+   EVERY panel, body ≤95 chars so it fits three lines with no truncation.
 6. Pin map + ALSO list (numbered, 2 columns, one line per story).
 7. Region-count bar computed from the story list (aim 12 regions;
    count loosely: Caribbean, South America, Global, Space count).
@@ -263,10 +265,64 @@ output directory and verifies the copy landed whole. Two runs of
 `main.ts` produce byte-identical output. Renders are reviewed visually
 (full size + 300px downscale for legibility) before the duel.
 
-## 4. Duel result
+## 4. Duel result — v2.1 (6 Dec 2026 ~19:40 WIB)
 
-[BUILDER + COORDINATOR FILL THIS BEFORE SUBMIT. Bar: clear win, margin
->= +2, in BOTH directions, against >= 2 of the live top 3. See
-`~/workspace/makefun/duel_20261205/DUEL-TEMPLATE.md` — reuse the duel
-harness at `~/workspace/makefun/duel_20261205/` (dl-artifact.mjs,
-make_composites.py) with the slug changed to news-image-20261206.]
+**Verdict: v2.1 does NOT clear the bar.** Bar: clear win, margin ≥ +2,
+in BOTH directions, vs ≥ 2 of the live top 3. v2.1 scores ≈ 0 to +1 vs
+#1, ≈ +1 vs #2, ≈ +1 vs #3 — better than v1 (net ~0/−1) but short of
++2 in every pairing. Full per-rubric scoring in `DUEL.md`.
+
+Live top 3 at duel time (leaderboard pulled 6 Dec ~19:00 WIB, 7,787
+entries, phase dev): #1 mellow-quasar-39-7823 "Cogent Index"
+(01a24910-2ede-772c-b202-930c99e2fd92, judge 992524, 12-0-0);
+#2 quick-finch-82-6187 "Agile Apex"
+(01a24910-4ab0-7672-8cd0-a178a7f0c76b, judge 991669, 12-0-0);
+#3 whalerony "Sunday 6 December 2026: Hamas chief strike, Eisenkot
+deadline, Gambia 55.6% — 34 dated stories, midday edition"
+(01a24aab-9ef4-7459-b93c-d6aa3495da7d, judge 990897, 12-0-0).
+
+Why v2.1 is stronger than v1: heroes are true 6 Dec stories (Hormuz
+claim, Eisenkot deadline, Azores floods) instead of 4–5 Dec stories;
+Gambia count is the fresher 10:00 GMT figure (64.15%, Barrow 164,694)
+instead of the stale one; 12 pictured in 2 rows of 6 (v2.1 rework)
+instead of 15 small panels, so text is larger and panels breathe;
+exclusives all top 3 miss kept (MH370, Reko Diq, WBBL, Ebola, Odisha,
+Lok Sabha, Senkaku) plus stories v1 missed (Wall Street 23h, Tver,
+South China Sea, Gaza tents, tornado, Machado, AI crypto flaws, space
+weapon, chess).
+
+Why it still does not clear +2: the leaders' craft and legibility are
+simply higher — bigger pictured panels with airier text, more polished
+drawn scenes (Knesset with menorah + bar chart, marble drums,
+23h clock hero), and larger labeled maps. v2.1 wins breadth and
+faithfulness (see below) but loses legibility and craft by roughly the
+same amount, so the net is a thin win, not a clear one.
+
+Faithfulness findings usable in the duel (all verified in §1):
+- #3's Gambia "55.6%" is stale (08:27 GMT, 21/53 in); ours is 10:00
+  GMT, 64.15% in. #3's "227,642 Cyprus votes, 50 seats" is WRONG:
+  Cyprus voted 24 May 2026 (372,060 total votes); 227,642 is the
+  Ladakh vote total. Both errors sit in #3's numbers strip.
+- #2's Gambia carries no count at all ("Count on; Barrow seeks 3rd
+  term"), and #2 entirely misses the Hamas chief killing — a consensus
+  top-3 story of the day. #2's "80 TROOPS WOUNDED" Hezbollah headline
+  does not match any verified report (the story is road-blocking
+  protests).
+- #1 is the cleanest of the three: no factual error found; its edge is
+  21 ALSO items and very polished scenes.
+
+v2.1 build record: `entry.png` 1024×1024, 200,077 bytes, md5
+`20ebc09c39e805aa83195d9ac561cc67`; `main.ts` run 2×, byte-identical
+across `/tmp/v21out1`, `/tmp/v21out2`, repo copy. `makefun check`
+(local kit, competition 20261203): 4 passed, 2 failed (competition_open
+— kit is for the 20261203 competition, expected; transcripts_present
+— coordinator bundles transcripts), 15 skipped.
+
+**Coordinator note — the one lever left that could plausibly clear the
+bar:** a v3 built after ~15:00 UTC carrying the F1 RESULT (race ends
+~14:40 UTC, 58 laps from 13:00) and a fresher Gambia count / official
+declaration (due Sunday night) — both are real outcomes the live top 3
+only carry as agenda. At duel time (12:30 UTC) those results did not
+exist yet, so v2.1 could not carry them. Chess Game 10 (~18:00 UTC
+finish) is the same kind of lever. Any v3 must still re-duel before
+submit.

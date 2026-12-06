@@ -4,11 +4,11 @@
 [![make.fun rank](https://make.fun/api/competitions/news-image-20261206/rank-badge)](https://make.fun/bounty/news-image-20261206)
 [![make.fun reward](https://make.fun/api/competitions/news-image-20261206/reward-badge)](https://make.fun/bounty/news-image-20261206)
 
-> **Built 6 Dec 2026 ~11:30 UTC (18:30 WIB).** 32 dated stories, 12 regions,
-> 18 drawn scenes (3 heroes + 15 pictured), pin map, ALSO list, region bar,
-> UTC timeline, DATE CHECK + HOW SURE legend. See `STUDY.md` (§1–§2) for
-> the verified news and the date traps caught, and `DUEL.md` for the duel
-> against the live top 3.
+> **Built 6 Dec 2026 ~12:30 UTC (19:30 WIB) — v2.1.** 34 dated stories, 12 regions,
+> 15 drawn scenes (3 heroes + 12 pictured), pin map + Middle East inset,
+> ALSO list, region bar, UTC timeline, DATE CHECK + HOW SURE legend.
+> See `STUDY.md` (§1–§4) for the verified news, the date traps caught,
+> and the duel against the live top 3, and `DUEL.md` for the full duel.
 
 Sum up the world's news of Sunday 6 December 2026 in one image: a
 one-page newspaper front page, 1024×1024, drawn by `draw.py` (PIL +
