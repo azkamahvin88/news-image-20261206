@@ -4,8 +4,8 @@
 [![make.fun rank](https://make.fun/badge/news-image-20261206/azkamahvin88/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
 [![make.fun reward](https://make.fun/badge/news-image-20261206/azkamahvin88/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
-> **Built 6 Dec 2026 ~12:30 UTC (19:30 WIB) — v2.1.** 34 dated stories, 12 regions,
-> 15 drawn scenes (3 heroes + 12 pictured), pin map + Middle East inset,
+> **Built 6 Dec 2026 ~14:30 UTC (21:30 WIB) — v3.** 34 dated stories, 12 regions,
+> 14 drawn scenes (4 heroes + 10 pictured), pin map + Middle East inset,
 > ALSO list, region bar, UTC timeline, DATE CHECK + HOW SURE legend.
 > See `STUDY.md` (§1–§4) for the verified news, the date traps caught,
 > and the duel against the live top 3, and `DUEL.md` for the full duel.

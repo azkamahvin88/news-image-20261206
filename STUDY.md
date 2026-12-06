@@ -326,3 +326,20 @@ only carry as agenda. At duel time (12:30 UTC) those results did not
 exist yet, so v2.1 could not carry them. Chess Game 10 (~18:00 UTC
 finish) is the same kind of lever. Any v3 must still re-duel before
 submit.
+
+## 5. v3 build record (6 Dec 2026 ~20:50 WIB / 13:50 UTC)
+
+Fresh session, builder-only. `main.ts` + `draw.py` written by hand
+from zero in this session (old files rm'd, never read). 4 heroes +
+10 pictured = 14 scenes, 34 stories, 12 regions. `entry.png`
+1024×1024, 226,227 bytes, md5
+`d061ab75e2c7dbce7cf5322ffe76b205`; `main.ts` run 2×, byte-identical.
+Keypair gate PASS (derived locally from
+`~/.makefun/keypairs/https_make.fun.json`, matches
+7dqS1TvuGfbpASwj7L2z7w2fbtE2xK7Buh2VVCQ2ANsY — makefun-key.mjs
+never used). README 3 live badges + About (website + topics
+makefun/bounties) verified via GitHub API before report. Quota at
+build time: entries_made 1, left today 5 of 6, can_submit yes.
+Duel v3 vs live top 3: +1/+1 vs all three — bar NOT met (see
+DUEL.md). F1 race still running at build time (Antonelli leading
+lap 2); v3.1 lever = F1 result + Gambia declaration + Chess G10.
